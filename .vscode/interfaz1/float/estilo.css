@@ -1,0 +1,42 @@
+.flota {
+    border: 1px solid black;
+    height: 80px;
+}
+
+.Flotante {
+    float: right;
+    padding: 5px 10px;
+    margin: 30px 10px 0 0;
+}
+
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.interfaz1 {
+    padding: 20px;
+}
+
+.sidebar {
+    float: left;
+    width: 25%;
+    border: 1px solid black;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.main {
+    float: right;
+    width: 70%;
+    border: 1px solid black;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.img {
+    border: 1px solid black;
+    height: 120px;
+    margin-bottom: 10px;
+}
